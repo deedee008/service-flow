@@ -220,3 +220,9 @@ __marimo__/
 .streamlit/secrets.toml
 
 .idea
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
